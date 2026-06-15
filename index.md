@@ -4,6 +4,13 @@ abstract: |
     This is a 100-150 word summary of our research, including the main objective, methods, key results, and conclusions. The abstract should provide readers with a clear overview of what the micropublication contains and its significance. Include the research question or hypothesis, the methodology employed, the key findings, and the main conclusions or implications of the work. This summary helps readers quickly assess whether the full content is relevant to their interests.
 acknowledgments: |
     This work was supported by the Impact Scholars Program. We acknowledge the contributions of [former team members, teaching assistants, or mentors whose involvement does not meet the criteria of any authorship role].
+parts:
+  zenodo_extra_description: |
+    This is the first paragraph of the extra Zenodo description.
+    It should appear after the abstract and before the program attribution.
+
+    This is the **second paragraph** — testing that multi-line content is handled correctly.
+    The script should strip markup and emit plain text wrapped in `<p>` tags.
 ---
 
 # Description
