@@ -1,14 +1,13 @@
 version: 1
 extends:
-- https://raw.githubusercontent.com/impact-scholars/impact-scholars.github.io/v0.1.0/nexus.yml
-- https://raw.githubusercontent.com/impact-scholars/isp-actions-config/v0.1.0/isp-micropublication-2025.yml
-
+- ./base.yaml
+- ./2025.yaml
 project:
   # Uncomment and fill when published
   # doi: 10.5281/zenodo.XXXXXXX
   # date: YYYY-MM-DD
   authors:
-  - name: Doe, J.
+  - name: Jane Doe
     orcid: 0000-0000-0000-0001
     affiliations:
     - Department of Geosciences and Natural Resource Management, University of Copenhagen, Denmark
@@ -53,6 +52,7 @@ project:
 
   toc:
   - file: index.md
+  - file: supplementary.md
 
   id: isp-micropublication-template
   title: This is the title of our awesome micropublication
@@ -62,9 +62,21 @@ project:
   - keyword3
   - keyword4
   github: https://github.com/pollomarzo/test-zenodo-drop
+  options:
+    youtube: https://www.youtube.com/watch?v=sLHtY59F0jw
   bibliography:
   - bib.bib
   # downloads:
   # - file: supplementary-material.zip
   #   title: Supplementary Material
   doi: 10.5072/zenodo.495461
+  exports:
+  - format: typst
+    id: typst-pdf
+    template: ../isp-lapreprint-typst
+    # full_width_body: false
+    articles:
+    - file: index.md
+      title: null
+    - file: supplementary.md
+      title: null

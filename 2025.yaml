@@ -1,0 +1,19 @@
+version: 1
+
+extends:
+- ./base.yaml
+
+project:
+  subject: Micropublication
+  venue: Impact Scholars Program 2025
+  exports:
+  - format: typst
+    id: typst-pdf
+    template: /home/paolo/Documents/work/nexus/isp-lapreprint-typst
+    articles:
+    - file: index.md
+      # level: 0
+  license: CC-BY-4.0
+  open_access: true
+  funding: |
+    Impact Scholars Program
