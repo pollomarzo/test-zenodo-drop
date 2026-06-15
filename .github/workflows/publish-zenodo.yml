@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   publish:
-    uses: impact-scholars/isp-actions-config/.github/workflows/publish-zenodo.yml@v0.2.0
+    uses: impact-scholars/isp-actions-config/.github/workflows/publish-zenodo.yml@zenodo-extra-description
     with:
       tag: ${{ github.ref_name }}
     secrets:
